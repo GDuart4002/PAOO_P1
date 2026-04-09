@@ -1,0 +1,16 @@
+{
+  "name": "paoo_p1",
+  "version": "1.0.0",
+  "description": "Gabriel Duarte Camilo dos Santos RA 2040482322052",
+  "main": "P1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.15.0"
+  }
+}
